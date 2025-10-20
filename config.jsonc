@@ -1,0 +1,43 @@
+
+{
+	// load modules
+	"include": "~/.config/waybar/modules.json",
+	
+	// general settings
+	"position": "top",
+	"margin-top": 8,
+	"margin-bottom": 0,
+	"layer": "top",
+	"margin-left": 8,
+	"margin-right": 8,    
+	"spacing": 10,
+	"fixed-center": true,
+	"exclusive": true,
+	
+	// modules
+	"modules-left": [
+        "custom/logo",
+	    "hyprland/workspaces",
+        ],
+        
+        "modules-center": [
+            "clock"
+        ],
+        
+       "modules-right": [
+           "tray",
+           "custom/powerprofiles",
+           "group/hardware",
+           "pulseaudio",
+           "network",
+           "battery", 
+           "custom/power",
+        ],
+
+
+    "custom/artName": {
+        "exec": "tail -n 1 ~/.cache/wal/colors.sh",
+        "format": "{}",
+        "tooltip" : "false",
+  }
+}
