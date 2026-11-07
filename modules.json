@@ -11,7 +11,7 @@
 			"2": "󰍉",
 			"3": "",
             "4": "",
-            "5": "󰎱",
+            "5": "󰿏",
             "6": "󰎳",
             "7": "󰎶",
             "8": "󰎹",
@@ -127,19 +127,17 @@
 	},
 
 	// network
-	"network": {
-		"format": "{ifname}",
-		"format-wifi": " {signalStrength}%",
-		"format-ethernet": "󰌘 {ifname}",
-		"format-disconnected": "disconnected",
-		"tooltip-format": "󰌘 {ifname} via {gwaddri}",
-		"tooltip-format-wifi": " {ifname} @ {essid}\nIP: {ipaddr}\nStrength: {signalStrength}%\nFreq: {frequency}MHz\n {bandwidthUpBits}  {bandwidthDownBits}",
-		"tooltip-format-ethernet": "󰌘 {ifname}\nIP: {ipaddr}\n  {bandwidthUpBits}  {bandwidthDownBits}",
-		"tooltip-format-disconnected": "disconnected",
-		"max-length": 50,
-		"on-click": "nm-connection-editor"
-		//"on-click": "~/dotfiles/.settings/networkmanager.sh"
-	},
+
+"network": {
+  "format-wifi": " {signalStrength}%",
+  "format-ethernet": "󰌘 {ifname}",
+  "format-disconnected": "󰖪",
+  "tooltip-format-wifi": " {essid}\nIP: {ipaddr}\nStrength: {signalStrength}%",
+  "tooltip-format-ethernet": "󰌘 {ifname}\nIP: {ipaddr}",
+  "tooltip-format-disconnected": "Disconnected",
+  "on-click": "nm-connection-editor"
+}
+,
 	
 	// battery
 	"battery": {
